@@ -2,410 +2,106 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Product Details | Adir Selection</title>
-  <meta name="description" content="View product details - Adir Selection premium fragrance wholesale distributor.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <style>
-    /* Product Detail Styles */
-    .product-detail {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      align-items: start;
-    }
-
-    /* Gallery */
-    .gallery { position: relative; }
-    .gallery-main {
-      width: 100%;
-      height: 480px;
-      background: #f8f8f8;
-      border-radius: 12px;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid #eee;
-    }
-    .gallery-main img {
-      max-width: 90%;
-      max-height: 90%;
-      object-fit: contain;
-    }
-    .gallery-thumbs {
-      display: flex;
-      gap: 10px;
-      margin-top: 16px;
-      overflow-x: auto;
-      padding-bottom: 8px;
-    }
-    .gallery-thumb {
-      width: 72px;
-      height: 72px;
-      flex-shrink: 0;
-      border-radius: 8px;
-      border: 2px solid #eee;
-      overflow: hidden;
-      cursor: pointer;
-      background: #f8f8f8;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: border-color 0.3s;
-    }
-    .gallery-thumb.active,
-    .gallery-thumb:hover {
-      border-color: var(--gold);
-    }
-    .gallery-thumb img {
-      max-width: 90%;
-      max-height: 90%;
-      object-fit: contain;
-    }
-
-    /* Info */
-    .product-info-section { padding-top: 8px; }
-    .product-brand-label {
-      font-size: 0.85rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
-    .product-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 2rem;
-      font-weight: 700;
-      color: var(--navy);
-      line-height: 1.3;
-      margin-bottom: 20px;
-    }
-    .product-meta-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      margin-bottom: 28px;
-    }
-    .product-meta-item {
-      background: var(--cream);
-      padding: 16px 20px;
-      border-radius: 8px;
-    }
-    .product-meta-item h4 {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--text-light);
-      margin-bottom: 4px;
-    }
-    .product-meta-item p {
-      font-size: 1rem;
-      font-weight: 500;
-      color: var(--navy);
-    }
-    .product-description {
-      margin-bottom: 32px;
-    }
-    .product-description h3 {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.3rem;
-      color: var(--navy);
-      margin-bottom: 12px;
-    }
-    .product-description p {
-      color: var(--text-light);
-      line-height: 1.8;
-      font-size: 1rem;
-    }
-    .product-cta {
-      display: inline-block;
-      padding: 14px 36px;
-      background: var(--gold);
-      color: var(--white);
-      font-size: 0.9rem;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      border-radius: 4px;
-      transition: all 0.3s;
-    }
-    .product-cta:hover {
-      background: var(--gold-light);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 25px rgba(184,134,11,0.3);
-    }
-    .back-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--text-light);
-      font-size: 0.9rem;
-      margin-bottom: 32px;
-      transition: color 0.3s;
-    }
-    .back-link:hover { color: var(--gold); }
-    .back-link svg { width: 16px; height: 16px; fill: currentColor; }
-
-    /* Related products */
-    .related-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-      gap: 24px;
-    }
-
-    /* Not found */
-    .not-found {
-      text-align: center;
-      padding: 80px 20px;
-    }
-    .not-found h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 2rem;
-      color: var(--navy);
-      margin-bottom: 12px;
-    }
-    .not-found p {
-      color: var(--text-light);
-      margin-bottom: 28px;
-    }
-
-    @media (max-width: 768px) {
-      .product-detail { grid-template-columns: 1fr; gap: 32px; }
-      .gallery-main { height: 340px; }
-      .product-title { font-size: 1.5rem; }
-      .product-meta-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fragrance details | ADIR Selection</title>
+  <meta name="description" content="Discover the fragrance, explore related perfumes and request wholesale pricing from ADIR Selection.">
+  <meta name="theme-color" content="#101d15">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/fonts/cormorantgaramond.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script defer src="translations.js?v=2"></script>
+  <script defer src="site.js"></script>
+  <script defer src="catalog-data.js"></script>
+  <script defer src="collection.js"></script>
 </head>
-<body>
-
-  <!-- HEADER -->
-  <header id="header" class="scrolled header-with-logo">
-    <div class="header-logo-bar">
-      <a href="index.html"><img src="Website Material/Logo/Logo white.png" alt="ADIR Selection" class="header-center-logo"></a>
-    </div>
-    <nav class="container">
-      <div class="nav-brand"></div>
-      <div class="nav-links" id="navLinks">
+<body class="product" id="top">
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" dir="ltr" aria-label="ADIR Selection"><span>ADIR</span><small>SELECTION</small></a>
+      <nav id="navigation">
         <a href="index.html" data-i18n="nav.home">Home</a>
         <a href="about.html" data-i18n="nav.about">About</a>
         <a href="brands.html" data-i18n="nav.brands">Brands</a>
-        <a href="catalog.html" class="active" data-i18n="nav.catalog">Catalog</a>
-        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="catalog.html" aria-current="page" data-i18n="nav.catalog">Catalog</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact us</a>
+      </nav>
+      <div class="tools">
+        <a href="catalog.html#search" class="search-link" data-label="nav.search" aria-label="Search catalog"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17l5 5M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0"/></svg></a>
+        <details class="languages">
+          <summary data-label="nav.lang" aria-label="Choose language"><svg class="icon globe" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M16.5 12c0 5.5-2 10-4.5 10S7.5 17.5 7.5 12s2-10 4.5-10 4.5 4.5 4.5 10"/></svg><span id="lang">EN</span><svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+          <div class="choices">
+            <button type="button" lang="en" data-lang="en">English</button>
+            <button type="button" lang="he" data-lang="he">עברית</button>
+          </div>
+        </details>
+        <a class="contact-link" href="contact.html"><span data-i18n="nav.contact">Contact us</span><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        <button type="button" class="menu" aria-label="Menu" data-label="nav.menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
       </div>
-      <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()" aria-label="Switch language">עב</button>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
+    </div>
   </header>
 
-  <!-- PAGE HERO -->
-  <section class="page-hero" style="padding: 220px 0 50px;">
-    <div class="page-hero-inner container">
-      <h1 id="heroTitle" data-i18n="product.hero.title">Product Details</h1>
+  <main id="main">
+    <div class="wrap details section">
+      <a class="back" href="catalog.html"><span data-i18n="product.back">Back to catalog</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+      <section id="product" class="product-layout" hidden>
+        <div>
+          <div class="gallery">
+            <img id="mainImage" alt="">
+            <span class="unavailable" data-i18n="product.noimage">Image unavailable</span>
+          </div>
+          <div id="thumbs"></div>
+        </div>
+        <div class="information">
+          <a class="eyebrow" id="maker" dir="ltr"></a>
+          <h1 id="name" dir="auto"></h1>
+          <dl id="specs"></dl>
+          <a class="button inquiry" href="contact.html"><span data-i18n="product.ask">Inquire about this fragrance</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+          <div id="description">
+            <h2 data-i18n="product.about">About this fragrance</h2>
+            <p dir="auto"></p>
+          </div>
+        </div>
+      </section>
+      <section id="related" hidden>
+        <h2><span data-i18n="product.more">More from</span> <bdi></bdi></h2>
+        <div class="grid"></div>
+      </section>
+      <div class="empty" hidden><h1 data-i18n="product.notfound">Fragrance not found</h1><a class="button" href="catalog.html"><span data-i18n="home.cta">Explore catalog</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a></div>
     </div>
-  </section>
+  </main>
 
-  <!-- PRODUCT CONTENT -->
-  <section class="section" style="background: var(--cream);" id="productSection">
-    <div class="container" id="productContent">
-      <!-- Filled by JS -->
-    </div>
-  </section>
-
-  <!-- RELATED PRODUCTS -->
-  <section class="section" id="relatedSection" style="display: none;">
-    <div class="container">
-      <h2 class="section-title"><span data-i18n="product.related">More from</span> <span id="relatedBrand"></span></h2>
-      <div class="gold-line"></div>
-      <div class="related-grid" id="relatedGrid"></div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta-banner">
-    <div class="container">
-      <h2 data-i18n="cta.product.title">Interested in This Product?</h2>
-      <p data-i18n="cta.product.text">Contact us for wholesale pricing and availability.</p>
-      <a href="contact.html" class="cta-btn" data-i18n="cta.product.btn">Request Pricing</a>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
   <footer>
-    <div class="container">
+    <div class="wrap">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <img src="Website Material/Logo/Logo white.png" alt="ADIR Selection" class="footer-logo">
-          <p data-i18n="footer.tagline">Your trusted partner in fine fragrance distribution. We bring premium, niche, and designer perfumes to a selected customer base.</p>
+        <div><a class="wordmark" href="index.html" dir="ltr" aria-label="ADIR Selection"><span>ADIR</span><small>SELECTION</small></a><p data-i18n="footer.title">Fine fragrance distribution</p></div>
+        <div class="footer-links">
+          <h2 data-i18n="footer.links">Explore</h2>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="brands.html" data-i18n="nav.brands">Brands</a>
+          <a href="catalog.html" data-i18n="nav.catalog">Catalog</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact us</a>
         </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.pages">Pages</h4>
-          <a href="index.html" data-i18n="footer.home">Home</a>
-          <a href="about.html" data-i18n="footer.about">About Us</a>
-          <a href="brands.html" data-i18n="footer.brands">Our Brands</a>
-          <a href="catalog.html" data-i18n="footer.catalog">Catalog</a>
-          <a href="contact.html" data-i18n="footer.contact">Contact</a>
+        <div class="footer-links">
+          <h2 data-i18n="footer.brands">Fragrance houses</h2>
+          <a dir="ltr" href="catalog.html?brand=Lattafa">Lattafa</a>
+          <a dir="ltr" href="catalog.html?brand=Tom%20Ford">Tom Ford</a>
+          <a dir="ltr" href="catalog.html?brand=Gucci">Gucci</a>
+          <a dir="ltr" href="catalog.html?brand=Afnan">Afnan</a>
+          <a dir="ltr" href="catalog.html?brand=Givenchy">Givenchy</a>
         </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.topbrands">Top Brands</h4>
-          <a href="catalog.html?brand=Lattafa">Lattafa</a>
-          <a href="catalog.html?brand=RASASI">Rasasi</a>
-          <a href="catalog.html?brand=Afnan">Afnan</a>
-          <a href="catalog.html?brand=Al Haramain">Al Haramain</a>
-          <a href="catalog.html?brand=Tom Ford">Tom Ford</a>
-        </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.contactheader">Contact</h4>
-          <a href="mailto:sales@adirselection.com">sales@adirselection.com</a>
-          <a href="tel:+97239297040">+972 (0) 3-9297040</a>
-          <a data-i18n="footer.location">Tel Aviv, Israel</a>
+        <div class="footer-links">
+          <h2 data-i18n="nav.contact">Contact us</h2>
+          <a dir="ltr" href="mailto:sales@adirselection.com">sales@adirselection.com</a>
+          <p data-i18n="footer.location">Tel Aviv, Israel</p>
         </div>
       </div>
-      <div class="footer-bottom" data-i18n="footer.copyright">
-        &copy; 2025 ADIR Selection. All Rights Reserved.
+      <div class="baseline">
+        <p>© <span class="year">2026</span> ADIR Selection Ltd. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <a href="#top"><span data-i18n="nav.top">Back to top</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
       </div>
     </div>
   </footer>
-
-  <script src="translations.js"></script>
-  <script src="catalog-data.js"></script>
-  <script>
-    // Get product ID from URL
-    var urlParams = new URLSearchParams(window.location.search);
-    var productId = parseInt(urlParams.get('id'));
-    var product = products.find(function(p) { return p.id === productId; });
-
-    var content = document.getElementById('productContent');
-    var heroTitle = document.getElementById('heroTitle');
-
-    function escapeHtml(str) {
-      var div = document.createElement('div');
-      div.textContent = str;
-      return div.innerHTML;
-    }
-
-    function renderProductCard(p) {
-      return '<a href="product.html?id=' + p.id + '" class="product-card">' +
-        '<img class="product-card-img" src="' + escapeHtml(p.image) + '" alt="' + escapeHtml(p.title) + '" loading="lazy">' +
-        '<div class="product-card-body">' +
-          '<div class="product-card-brand">' + escapeHtml(p.brand) + '</div>' +
-          '<div class="product-card-title">' + escapeHtml(p.title) + '</div>' +
-          '<div class="product-card-meta">' +
-            '<span class="product-tag">' + escapeHtml(p.size) + '</span>' +
-            '<span class="product-tag">' + escapeHtml(p.audience) + '</span>' +
-          '</div>' +
-        '</div>' +
-      '</a>';
-    }
-
-    function renderProduct() {
-      if (!product) {
-        heroTitle.textContent = t('product.notfound.title');
-        heroTitle.removeAttribute('data-i18n');
-        content.innerHTML = '<div class="not-found">' +
-          '<h2>' + t('product.notfound.title') + '</h2>' +
-          '<p>' + t('product.notfound.text') + '</p>' +
-          '<a href="catalog.html" class="hero-btn">' + t('product.notfound.btn') + '</a>' +
-        '</div>';
-      } else {
-        // Update page title
-        document.title = product.title + ' | Adir Selection';
-        heroTitle.textContent = product.brand;
-        heroTitle.removeAttribute('data-i18n');
-
-        // Build gallery
-        var thumbsHtml = '';
-        product.images.forEach(function(img, i) {
-          thumbsHtml += '<div class="gallery-thumb' + (i === 0 ? ' active' : '') + '" onclick="changeImage(\'' + img + '\', this)">' +
-            '<img src="' + escapeHtml(img) + '" alt="View ' + (i + 1) + '">' +
-          '</div>';
-        });
-
-        // Build meta
-        var descHtml = '';
-        if (product.description) {
-          descHtml = '<div class="product-description">' +
-            '<h3>' + t('product.description') + '</h3>' +
-            '<p>' + escapeHtml(product.description) + '</p>' +
-          '</div>';
-        }
-
-        content.innerHTML =
-          '<a href="catalog.html" class="back-link">' +
-            '<svg viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>' +
-            t('product.back') +
-          '</a>' +
-          '<div class="product-detail">' +
-            '<div class="gallery">' +
-              '<div class="gallery-main"><img id="mainImage" src="' + escapeHtml(product.image) + '" alt="' + escapeHtml(product.title) + '"></div>' +
-              (product.images.length > 1 ? '<div class="gallery-thumbs">' + thumbsHtml + '</div>' : '') +
-            '</div>' +
-            '<div class="product-info-section">' +
-              '<div class="product-brand-label">' + escapeHtml(product.brand) + '</div>' +
-              '<h1 class="product-title">' + escapeHtml(product.title) + '</h1>' +
-              '<div class="product-meta-grid">' +
-                '<div class="product-meta-item"><h4>' + t('product.size') + '</h4><p>' + escapeHtml(product.size) + '</p></div>' +
-                '<div class="product-meta-item"><h4>' + t('product.scent') + '</h4><p>' + escapeHtml(product.scent) + '</p></div>' +
-                '<div class="product-meta-item"><h4>' + t('product.for') + '</h4><p>' + escapeHtml(product.audience) + '</p></div>' +
-                '<div class="product-meta-item"><h4>' + t('product.brand') + '</h4><p>' + escapeHtml(product.brand) + '</p></div>' +
-              '</div>' +
-              descHtml +
-              '<a href="contact.html" class="product-cta">' + t('product.inquire') + '</a>' +
-            '</div>' +
-          '</div>';
-
-        // Related products (same brand, exclude current)
-        var related = products.filter(function(p) {
-          return p.brand === product.brand && p.id !== product.id;
-        }).slice(0, 4);
-
-        if (related.length > 0) {
-          var relatedSection = document.getElementById('relatedSection');
-          var relatedGrid = document.getElementById('relatedGrid');
-          document.getElementById('relatedBrand').textContent = product.brand;
-          relatedSection.style.display = '';
-
-          var relatedHtml = '';
-          related.forEach(function(p) {
-            relatedHtml += renderProductCard(p);
-          });
-          relatedGrid.innerHTML = relatedHtml;
-        }
-      }
-    }
-
-    renderProduct();
-
-    // Re-render on language change
-    window.addEventListener('languageChanged', function() {
-      renderProduct();
-      applyTranslations();
-    });
-
-    // Image gallery
-    function changeImage(src, thumbEl) {
-      document.getElementById('mainImage').src = src;
-      document.querySelectorAll('.gallery-thumb').forEach(function(t) {
-        t.classList.remove('active');
-      });
-      thumbEl.classList.add('active');
-    }
-
-    // Shared UI
-    document.getElementById('menuToggle').addEventListener('click', function() {
-      document.getElementById('navLinks').classList.toggle('open');
-    });
-    document.querySelectorAll('.nav-links a').forEach(function(link) {
-      link.addEventListener('click', function() { document.getElementById('navLinks').classList.remove('open'); });
-    });
-  </script>
-
 </body>
 </html>

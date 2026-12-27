@@ -2,220 +2,103 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us | ADIR Selection</title>
-  <meta name="description" content="Contact ADIR Selection for wholesale fragrance inquiries. We distribute perfumes to a selected group of customers.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us | ADIR Selection</title>
+  <meta name="description" content="Contact ADIR Selection in Tel Aviv for wholesale fragrance pricing, availability and distribution inquiries.">
+  <meta name="theme-color" content="#101d15">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/fonts/cormorantgaramond.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script defer src="translations.js?v=2"></script>
+  <script defer src="site.js"></script>
+  <script defer src="contact.js"></script>
 </head>
-<body>
-
-  <!-- HEADER -->
-  <header id="header" class="scrolled header-with-logo">
-    <div class="header-logo-bar">
-      <a href="index.html"><img src="Website Material/Logo/Logo white.png" alt="ADIR Selection" class="header-center-logo"></a>
-    </div>
-    <nav class="container">
-      <div class="nav-brand"></div>
-      <div class="nav-links" id="navLinks">
+<body class="contact" id="top">
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" dir="ltr" aria-label="ADIR Selection"><span>ADIR</span><small>SELECTION</small></a>
+      <nav id="navigation">
         <a href="index.html" data-i18n="nav.home">Home</a>
         <a href="about.html" data-i18n="nav.about">About</a>
         <a href="brands.html" data-i18n="nav.brands">Brands</a>
         <a href="catalog.html" data-i18n="nav.catalog">Catalog</a>
-        <a href="contact.html" class="active" data-i18n="nav.contact">Contact</a>
+        <a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact us</a>
+      </nav>
+      <div class="tools">
+        <a href="catalog.html#search" class="search-link" data-label="nav.search" aria-label="Search catalog"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17l5 5M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0"/></svg></a>
+        <details class="languages">
+          <summary data-label="nav.lang" aria-label="Choose language"><svg class="icon globe" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M16.5 12c0 5.5-2 10-4.5 10S7.5 17.5 7.5 12s2-10 4.5-10 4.5 4.5 4.5 10"/></svg><span id="lang">EN</span><svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+          <div class="choices">
+            <button type="button" lang="en" data-lang="en">English</button>
+            <button type="button" lang="he" data-lang="he">עברית</button>
+          </div>
+        </details>
+        <a class="contact-link" href="contact.html"><span data-i18n="nav.contact">Contact us</span><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        <button type="button" class="menu" aria-label="Menu" data-label="nav.menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
       </div>
-      <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()" aria-label="Switch language">עב</button>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
+    </div>
   </header>
 
-  <!-- PAGE HERO -->
-  <section class="page-hero" style="padding-top: 220px;">
-    <div class="page-hero-inner container">
-      <h1 data-i18n="contact.hero.title">Contact Us</h1>
+  <main id="main">
+    <div class="wrap section contact-grid">
+      <section class="direct">
+        <p class="eyebrow" data-i18n="partners.label">Wholesale inquiries</p>
+        <h1 data-i18n="contact.title">Contact us</h1>
+        <p data-i18n="contact.copy">For wholesale pricing, product availability or distribution inquiries, send a message to our team.</p>
+        <dl>
+          <div><dt data-i18n="contact.mail">Email</dt><dd><a href="mailto:sales@adirselection.com">sales@adirselection.com</a></dd></div>
+          <div><dt data-i18n="contact.address">Office</dt><dd>ADIR Selection Ltd.<br><span data-i18n="contact.street">5 Yuval Neeman St.</span><br><span data-i18n="contact.city">Tel Aviv 6967172, Israel</span></dd></div>
+          <div><dt data-i18n="contact.number">Company number</dt><dd>517057568</dd></div>
+        </dl>
+      </section>
+      <form id="contactForm" action="https://formsubmit.co/ajax/sales@adirselection.com" method="post">
+        <h2 data-i18n="contact.form">Send a message</h2>
+        <input type="hidden" name="_subject" value="New Contact Form Submission - ADIR Selection">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
+        <label><span data-i18n="contact.name">Full name</span><span aria-hidden="true"> *</span><input type="text" name="name" autocomplete="name" required></label>
+        <label><span data-i18n="contact.company">Company</span><input type="text" name="company" autocomplete="organization"></label>
+        <label><span data-i18n="contact.email">Email address</span><span aria-hidden="true"> *</span><input type="email" name="email" autocomplete="email" required dir="ltr"></label>
+        <label><span data-i18n="contact.phone">Phone number</span><input type="tel" name="phone" id="phone" autocomplete="tel" dir="ltr"></label>
+        <label class="message"><span data-i18n="contact.message">Message</span><span aria-hidden="true"> *</span><textarea rows="4" name="message" required data-placeholder="contact.placeholder" placeholder="Which fragrances and quantities are you interested in?"></textarea></label>
+        <button class="button" type="submit"><span data-i18n="contact.submit">Send message</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
+        <p role="status" id="status"></p>
+      </form>
     </div>
-    <p data-i18n="contact.hero.subtitle">We distribute perfumes to a selected group of customers. Contact us to become a customer.</p>
-  </section>
+  </main>
 
-  <!-- CONTACT -->
-  <section class="section" style="background: var(--cream);">
-    <div class="container">
-      <div class="contact-grid fade-in">
-        <div class="contact-info">
-          <h3 data-i18n="contact.info.title">Get In Touch</h3>
-          <div class="gold-line"></div>
-          <p data-i18n="contact.info.text">We distribute perfumes to a selected group of customers. Contact us to become a customer and gain access to our exclusive portfolio of premium fragrance brands.</p>
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
-            </div>
-            <div class="contact-item-text">
-              <h4 data-i18n="contact.phone">Phone</h4>
-              <p>+972 (0) 3-9297040</p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-            </div>
-            <div class="contact-item-text">
-              <h4 data-i18n="contact.email">Email</h4>
-              <p><a href="mailto:sales@adirselection.com" style="color: var(--gold);">sales@adirselection.com</a></p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
-            </div>
-            <div class="contact-item-text">
-              <h4 data-i18n="contact.address">Address</h4>
-              <p>ADIR SELECTION LTD.<br>5 Yuval Neeman st<br>Tel Aviv 6967172<br>Israel</p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
-            </div>
-            <div class="contact-item-text">
-              <h4 data-i18n="contact.company.number">Company Number</h4>
-              <p>517057568</p>
-            </div>
-          </div>
-        </div>
-        <div class="contact-form">
-          <h3 data-i18n="contact.form.title">Send Us a Message</h3>
-          <form id="contactForm" action="https://formsubmit.co/ajax/sales@adirselection.com" method="POST" onsubmit="handleSubmit(event)">
-            <input type="hidden" name="_subject" value="New Contact Form Submission - ADIR Selection">
-            <input type="hidden" name="_template" value="table">
-            <input type="text" name="_honey" style="display:none">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name" data-i18n="contact.form.name">Full Name</label>
-                <input type="text" id="name" name="name" required placeholder="Your name" data-i18n-placeholder="contact.form.name.placeholder">
-              </div>
-              <div class="form-group">
-                <label for="company" data-i18n="contact.form.company">Company</label>
-                <input type="text" id="company" name="company" placeholder="Your company" data-i18n-placeholder="contact.form.company.placeholder">
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="email" data-i18n="contact.form.email">Email</label>
-              <input type="email" id="email" name="email" required placeholder="your@email.com" data-i18n-placeholder="contact.form.email.placeholder">
-            </div>
-            <div class="form-group">
-              <label for="phone" data-i18n="contact.form.phone">Phone</label>
-              <input type="tel" id="phone" name="phone" placeholder="Your phone number" data-i18n-placeholder="contact.form.phone.placeholder">
-            </div>
-            <div class="form-group">
-              <label for="message" data-i18n="contact.form.message">Message</label>
-              <textarea id="message" name="message" required placeholder="Tell us about your needs..." data-i18n-placeholder="contact.form.message.placeholder"></textarea>
-            </div>
-            <button type="submit" class="submit-btn" id="submitBtn" data-i18n="contact.form.submit">Send Message</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
   <footer>
-    <div class="container">
+    <div class="wrap">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <img src="Website Material/Logo/Logo white.png" alt="ADIR Selection" class="footer-logo">
-          <p data-i18n="footer.tagline">Your trusted partner in fine fragrance distribution. We bring premium, niche, and designer perfumes to a selected customer base.</p>
+        <div><a class="wordmark" href="index.html" dir="ltr" aria-label="ADIR Selection"><span>ADIR</span><small>SELECTION</small></a><p data-i18n="footer.title">Fine fragrance distribution</p></div>
+        <div class="footer-links">
+          <h2 data-i18n="footer.links">Explore</h2>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="brands.html" data-i18n="nav.brands">Brands</a>
+          <a href="catalog.html" data-i18n="nav.catalog">Catalog</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact us</a>
         </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.pages">Pages</h4>
-          <a href="index.html" data-i18n="footer.home">Home</a>
-          <a href="about.html" data-i18n="footer.about">About Us</a>
-          <a href="brands.html" data-i18n="footer.brands">Our Brands</a>
-          <a href="catalog.html" data-i18n="footer.catalog">Catalog</a>
-          <a href="contact.html" data-i18n="footer.contact">Contact</a>
+        <div class="footer-links">
+          <h2 data-i18n="footer.brands">Fragrance houses</h2>
+          <a dir="ltr" href="catalog.html?brand=Lattafa">Lattafa</a>
+          <a dir="ltr" href="catalog.html?brand=Tom%20Ford">Tom Ford</a>
+          <a dir="ltr" href="catalog.html?brand=Gucci">Gucci</a>
+          <a dir="ltr" href="catalog.html?brand=Afnan">Afnan</a>
+          <a dir="ltr" href="catalog.html?brand=Givenchy">Givenchy</a>
         </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.topbrands">Top Brands</h4>
-          <a href="catalog.html?brand=Lattafa">Lattafa</a>
-          <a href="catalog.html?brand=RASASI">Rasasi</a>
-          <a href="catalog.html?brand=Afnan">Afnan</a>
-          <a href="catalog.html?brand=Al Haramain">Al Haramain</a>
-          <a href="catalog.html?brand=Tom Ford">Tom Ford</a>
-        </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.contactheader">Contact</h4>
-          <a href="mailto:sales@adirselection.com">sales@adirselection.com</a>
-          <a href="tel:+97239297040">+972 (0) 3-9297040</a>
-          <a data-i18n="footer.location">Tel Aviv, Israel</a>
+        <div class="footer-links">
+          <h2 data-i18n="nav.contact">Contact us</h2>
+          <a dir="ltr" href="mailto:sales@adirselection.com">sales@adirselection.com</a>
+          <p data-i18n="footer.location">Tel Aviv, Israel</p>
         </div>
       </div>
-      <div class="footer-bottom" data-i18n="footer.copyright">
-        &copy; 2025 ADIR Selection. All Rights Reserved.
+      <div class="baseline">
+        <p>© <span class="year">2026</span> ADIR Selection Ltd. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <a href="#top"><span data-i18n="nav.top">Back to top</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
       </div>
     </div>
   </footer>
-
-  <script src="translations.js"></script>
-  <script>
-    document.getElementById('menuToggle').addEventListener('click', function() {
-      document.getElementById('navLinks').classList.toggle('open');
-    });
-    document.querySelectorAll('.nav-links a').forEach(function(link) {
-      link.addEventListener('click', function() { document.getElementById('navLinks').classList.remove('open'); });
-    });
-    window.addEventListener('scroll', function() {
-      document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
-    });
-    var observer = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-    }, { threshold: 0.15 });
-    document.querySelectorAll('.fade-in').forEach(function(el) { observer.observe(el); });
-
-    function handleSubmit(e) {
-      e.preventDefault();
-      var form = e.target;
-      var btn = document.getElementById('submitBtn');
-      btn.textContent = t('contact.form.sending');
-      btn.disabled = true;
-
-      fetch(form.action, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          name: form.name.value,
-          company: form.company.value,
-          email: form.email.value,
-          phone: form.phone.value,
-          message: form.message.value,
-          _subject: form._subject.value,
-          _template: form._template.value
-        })
-      })
-      .then(function(response) { return response.json(); })
-      .then(function(data) {
-        btn.textContent = t('contact.form.sent');
-        btn.style.background = '#28a745';
-        setTimeout(function() {
-          btn.textContent = t('contact.form.submit');
-          btn.style.background = '';
-          btn.disabled = false;
-          form.reset();
-        }, 3000);
-      })
-      .catch(function(error) {
-        btn.textContent = t('contact.form.error');
-        btn.style.background = '#dc3545';
-        setTimeout(function() {
-          btn.textContent = t('contact.form.submit');
-          btn.style.background = '';
-          btn.disabled = false;
-        }, 3000);
-      });
-    }
-  </script>
-
 </body>
 </html>

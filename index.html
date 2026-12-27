@@ -2,182 +2,192 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ADIR Selection | Premium Fragrance Distribution</title>
-  <meta name="description" content="ADIR Selection – your trusted partner in fine fragrance distribution. We bring premium, niche, and designer perfumes to a selected customer base.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Discover designer, niche and Arabian perfumes for retail and wholesale partners. Explore the fragrance catalog and contact ADIR Selection in Tel Aviv.">
+  <meta name="theme-color" content="#101d15">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/fonts/cormorantgaramond.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/neroli.webp">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script defer src="translations.js?v=2"></script>
+  <script defer src="site.js"></script>
 </head>
-<body>
-
-  <!-- HEADER -->
-  <header id="header" class="scrolled header-with-logo">
-    <div class="header-logo-bar">
-      <a href="index.html"><img src="Website Material/Logo/Logo white.png" alt="ADIR Selection" class="header-center-logo"></a>
-    </div>
-    <nav class="container">
-      <div class="nav-brand"></div>
-      <div class="nav-links" id="navLinks">
-        <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+<body class="index" id="top">
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" dir="ltr" aria-label="ADIR Selection"><span>ADIR</span><small>SELECTION</small></a>
+      <nav id="navigation">
+        <a href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
         <a href="about.html" data-i18n="nav.about">About</a>
         <a href="brands.html" data-i18n="nav.brands">Brands</a>
         <a href="catalog.html" data-i18n="nav.catalog">Catalog</a>
-        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact us</a>
+      </nav>
+      <div class="tools">
+        <a href="catalog.html#search" class="search-link" data-label="nav.search" aria-label="Search catalog"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17l5 5M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0"/></svg></a>
+        <details class="languages">
+          <summary data-label="nav.lang" aria-label="Choose language"><svg class="icon globe" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M16.5 12c0 5.5-2 10-4.5 10S7.5 17.5 7.5 12s2-10 4.5-10 4.5 4.5 4.5 10"/></svg><span id="lang">EN</span><svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+          <div class="choices">
+            <button type="button" lang="en" data-lang="en">English</button>
+            <button type="button" lang="he" data-lang="he">עברית</button>
+          </div>
+        </details>
+        <a class="contact-link" href="contact.html"><span data-i18n="nav.contact">Contact us</span><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        <button type="button" class="menu" aria-label="Menu" data-label="nav.menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
       </div>
-      <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()" aria-label="Switch language">עב</button>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
+    </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero" style="padding-top: 200px;">
-    <div class="page-hero-inner container">
-      <h1 data-i18n="index.hero.title">We Bring You the Finest<br>Selection of Perfumes</h1>
-      <a href="contact.html" class="hero-btn" style="margin-top: 24px;" data-i18n="index.hero.btn">Contact Us</a>
-    </div>
-  </section>
-
-  <!-- PRODUCT CAROUSEL -->
-  <section class="carousel-section">
-    <div class="container">
-      <h2 data-i18n="index.featured.title">Featured Fragrances</h2>
-      <div class="gold-line"></div>
-    </div>
-    <div class="carousel-track-wrapper">
-      <div class="carousel-track" id="carouselTrack">
-        <!-- Filled by JS -->
+  <main id="main">
+    <section class="hero" aria-label="ADIR Selection">
+      <div class="scenes" aria-hidden="true">
+        <img class="current" src="assets/neroli.webp" alt="" fetchpriority="high">
+        <img src="assets/amber.webp" alt="" fetchpriority="low">
+        <img src="assets/rose.webp" alt="" fetchpriority="low">
       </div>
-    </div>
-  </section>
-
-  <!-- ABOUT PREVIEW -->
-  <section class="section">
-    <div class="container">
-      <div class="about-grid fade-in">
-        <div class="about-image">
-          <img src="Website Material/Pictures/warehouse.jpg" alt="ADIR Selection warehouse">
+      <div class="wrap hero-inner">
+        <div aria-live="polite" aria-atomic="true">
+          <div class="slide">
+            <p class="eyebrow" data-i18n="home.label">Premium fragrance distribution</p>
+            <h1><span data-i18n="home.title">The art of</span><em data-i18n="home.accent">fragrance.</em></h1>
+            <p class="hero-description" data-i18n="home.intro">We bring fine fragrances from the world’s leading perfume houses to retail and wholesale partners.</p>
+            <a class="button light" href="catalog.html"><span data-i18n="home.cta">Explore catalog</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+          </div>
+          <div class="slide" hidden>
+            <p class="eyebrow" data-i18n="houses.label">Our portfolio</p>
+            <h2><span data-i18n="houses.title">The perfume</span><em data-i18n="houses.accent">houses.</em></h2>
+            <p class="hero-description" data-i18n="houses.intro">Discover designer labels, niche perfumers and the rich traditions of Arabian fragrance.</p>
+            <a class="button light" href="brands.html"><span data-i18n="houses.cta">Explore brands</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+          </div>
+          <div class="slide" hidden>
+            <p class="eyebrow" data-i18n="partners.label">Wholesale inquiries</p>
+            <h2><span data-i18n="partners.title">Partner</span><em data-i18n="partners.accent">with us.</em></h2>
+            <p class="hero-description" data-i18n="partners.intro">Tell us about your customers and the fragrances you’re looking for. We’ll help you build your selection.</p>
+            <a class="button light" href="contact.html"><span data-i18n="partners.cta">Get in touch</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+          </div>
         </div>
-        <div class="about-text">
-          <h3 data-i18n="index.about.title">ADIR Selection</h3>
-          <div class="gold-line"></div>
-          <p data-i18n="index.about.text">Our curated portfolio features a diverse range of globally renowned brands, selected for their quality, craftsmanship, and unique appeal. At ADIR Selection, we are dedicated to helping our partners thrive by delivering exceptional products and personalized service.</p>
-
-          <a href="about.html" class="hero-btn" style="margin-top: 28px;" data-i18n="index.about.btn">Learn More</a>
+        <div class="hero-bar">
+          <div class="slider-controls">
+            <button class="circle prev" type="button" data-label="home.prev" aria-label="Previous slide"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
+            <button class="circle next" type="button" data-label="home.next" aria-label="Next slide"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
+            <div class="progress" aria-hidden="true"><span id="number">01</span><span class="track"></span>03</div>
+          </div>
+          <a href="#selection" class="scroll"><span data-i18n="home.scroll">Scroll to explore</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- BRANDS PREVIEW -->
-  <section class="section" style="background: #f7f7f7;">
-    <div class="container">
-      <h2 class="section-title fade-in" data-i18n="index.brands.title">Our Brands</h2>
-      <div class="gold-line"></div>
-      <p class="section-subtitle fade-in" data-i18n="index.brands.subtitle">Authorized distributor of world-renowned fragrance houses</p>
-      <div class="brands-grid fade-in">
-        <a href="catalog.html?brand=Lattafa" class="brand-card"><img src="Website Material/Pictures/Brands/Lattafa.png" alt="Lattafa"></a>
-        <a href="catalog.html?brand=RASASI" class="brand-card"><img src="Website Material/Pictures/Brands/rasasi.png" alt="Rasasi"></a>
-        <a href="catalog.html?brand=Afnan" class="brand-card"><img src="Website Material/Pictures/Brands/Afnan.jpg" alt="Afnan"></a>
-        <a href="catalog.html?brand=Al Haramain" class="brand-card"><img src="Website Material/Pictures/Brands/Al haramain.png" alt="Al Haramain"></a>
-        <a href="catalog.html?brand=Armaf" class="brand-card"><img src="Website Material/Pictures/Brands/Armaf.png" alt="Armaf"></a>
-        <a href="catalog.html?brand=Tom Ford" class="brand-card"><img src="Website Material/Pictures/Brands/tom ford.png" alt="Tom Ford"></a>
-        <a href="catalog.html?brand=Gucci" class="brand-card"><img src="Website Material/Pictures/Brands/gucci_PNG19.png" alt="Gucci"></a>
-        <a href="catalog.html?brand=Givenchy" class="brand-card"><img src="Website Material/Pictures/Brands/Givenchy-Symbol.png" alt="Givenchy"></a>
-        <a href="catalog.html?brand=Dumont" class="brand-card"><img src="Website Material/Pictures/Brands/Dumont.png" alt="Dumont"></a>
-        <a href="catalog.html?brand=French Avenue" class="brand-card"><img src="Website Material/Pictures/Brands/frenchavenue.webp" alt="French Avenue"></a>
-      </div>
-      <div style="text-align: center; margin-top: 40px;">
-        <a href="brands.html" class="hero-btn" data-i18n="index.brands.btn">View All Brands</a>
+    <div class="strip" id="selection">
+      <div class="wrap">
+        <a class="house tom" href="catalog.html?brand=Tom%20Ford"><div class="mark" dir="ltr"><img src="Website Material/Pictures/Brands/tom ford.png" alt="Tom Ford"></div></a>
+        <a class="house lattafa" href="catalog.html?brand=Lattafa"><div class="mark" dir="ltr"><img src="Website Material/Pictures/Brands/lattafa-logo.svg" alt="Lattafa"></div></a>
+        <a class="house gucci" href="catalog.html?brand=Gucci"><div class="mark" dir="ltr"><span>GUCCI</span></div></a>
+        <a class="house rasasi" href="catalog.html?brand=RASASI"><div class="mark" dir="ltr"><img src="Website Material/Pictures/Brands/rasasi.jpg" alt="RASASI"></div></a>
+        <a class="house givenchy" href="catalog.html?brand=Givenchy"><div class="mark" dir="ltr"><span>GIVENCHY</span></div></a>
+        <a class="house armaf" href="catalog.html?brand=Armaf"><div class="mark" dir="ltr"><span>ARMAF</span></div></a>
       </div>
     </div>
-  </section>
 
-  <!-- CTA -->
-  <section class="cta-banner">
-    <div class="container">
-      <h2 data-i18n="cta.partner.title">Ready to Partner With Us?</h2>
-      <p data-i18n="cta.partner.text">Explore our full product catalog or get in touch to discuss opportunities.</p>
-      <a href="contact.html" class="cta-btn" data-i18n="cta.partner.btn">Contact Us Today</a>
-    </div>
-  </section>
+    <section class="wrap section edit">
+      <div class="section-head">
+        <div><p class="eyebrow" data-i18n="edit.label">The ADIR edit</p><h2 data-i18n="edit.title">Featured fragrances</h2></div>
+        <div class="slider-controls"><button class="circle prev" type="button" data-label="edit.prev" aria-label="Previous fragrances"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button><button class="circle next" type="button" data-label="edit.next" aria-label="Next fragrances"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button></div>
+      </div>
+      <div class="shelf">
+        <a class="card" href="product.html?id=12">
+          <div class="photo"><img loading="lazy" src="assets/selection/12.jpg" alt=""><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+          <div class="maker" dir="ltr">Lattafa</div>
+          <h3 dir="ltr">Khamrah</h3>
+        </a>
+        <a class="card" href="product.html?id=526">
+          <div class="photo"><img loading="lazy" src="assets/selection/526.jpg" alt=""><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+          <div class="maker" dir="ltr">Tom Ford</div>
+          <h3 dir="ltr">Ombré Leather</h3>
+        </a>
+        <a class="card" href="product.html?id=127">
+          <div class="photo"><img loading="lazy" src="assets/selection/127.jpg" alt=""><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+          <div class="maker" dir="ltr">Gucci</div>
+          <h3 dir="ltr">Flora Gorgeous Gardenia</h3>
+        </a>
+        <a class="card" href="product.html?id=433">
+          <div class="photo"><img loading="lazy" src="assets/selection/433.jpg" alt=""><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+          <div class="maker" dir="ltr">Givenchy</div>
+          <h3 dir="ltr">Gentleman Réserve Privée</h3>
+        </a>
+        <a class="card" href="product.html?id=55">
+          <div class="photo"><img loading="lazy" src="assets/selection/55.jpg" alt=""><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+          <div class="maker" dir="ltr">Al Haramain</div>
+          <h3 dir="ltr">Amber Oud Gold Edition</h3>
+        </a>
+        <a class="card" href="product.html?id=1">
+          <div class="photo"><img loading="lazy" src="assets/selection/1.jpg" alt=""><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+          <div class="maker" dir="ltr">Afnan</div>
+          <h3 dir="ltr">9 PM Night Out</h3>
+        </a>
+        <a class="card" href="product.html?id=165">
+          <div class="photo"><img loading="lazy" src="assets/selection/165.jpg" alt=""><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+          <div class="maker" dir="ltr">Gucci</div>
+          <h3 dir="ltr">Bloom</h3>
+        </a>
+        <a class="card" href="product.html?id=21">
+          <div class="photo"><img loading="lazy" src="assets/selection/21.jpg" alt=""><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div>
+          <div class="maker" dir="ltr">Rasasi</div>
+          <h3 dir="ltr">Hawas for Him</h3>
+        </a>
+      </div>
+      <a class="text-link" href="catalog.html"><span data-i18n="edit.all">View full catalog</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+    </section>
 
-  <!-- FOOTER -->
+    <section class="story">
+      <img loading="lazy" src="assets/amber.webp" alt="">
+      <div>
+        <p class="eyebrow" data-i18n="about.label">About ADIR Selection</p>
+        <h2 data-i18n="about.head">A personal approach to wholesale</h2>
+        <p data-i18n="about.intro">Based in Tel Aviv, ADIR Selection distributes designer, niche and Arabian perfumes to retailers and wholesalers.</p>
+        <a class="text-link" href="about.html"><span data-i18n="about.cta">About us</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="wrap">
+        <div><h2 data-i18n="cta.title">Work with us</h2><p data-i18n="cta.text">Contact our team for wholesale pricing and availability.</p></div>
+        <a class="button outline" href="contact.html"><span data-i18n="partners.cta">Get in touch</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <div class="container">
+    <div class="wrap">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <img src="Website Material/Logo/Logo white.png" alt="ADIR Selection" class="footer-logo">
-          <p data-i18n="footer.tagline">Your trusted partner in fine fragrance distribution. We bring premium, niche, and designer perfumes to a selected customer base.</p>
+        <div><a class="wordmark" href="index.html" dir="ltr" aria-label="ADIR Selection"><span>ADIR</span><small>SELECTION</small></a><p data-i18n="footer.title">Fine fragrance distribution</p></div>
+        <div class="footer-links">
+          <h2 data-i18n="footer.links">Explore</h2>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="brands.html" data-i18n="nav.brands">Brands</a>
+          <a href="catalog.html" data-i18n="nav.catalog">Catalog</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact us</a>
         </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.pages">Pages</h4>
-          <a href="index.html" data-i18n="footer.home">Home</a>
-          <a href="about.html" data-i18n="footer.about">About Us</a>
-          <a href="brands.html" data-i18n="footer.brands">Our Brands</a>
-          <a href="catalog.html" data-i18n="footer.catalog">Catalog</a>
-          <a href="contact.html" data-i18n="footer.contact">Contact</a>
+        <div class="footer-links">
+          <h2 data-i18n="footer.brands">Fragrance houses</h2>
+          <a dir="ltr" href="catalog.html?brand=Lattafa">Lattafa</a>
+          <a dir="ltr" href="catalog.html?brand=Tom%20Ford">Tom Ford</a>
+          <a dir="ltr" href="catalog.html?brand=Gucci">Gucci</a>
+          <a dir="ltr" href="catalog.html?brand=Afnan">Afnan</a>
+          <a dir="ltr" href="catalog.html?brand=Givenchy">Givenchy</a>
         </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.topbrands">Top Brands</h4>
-          <a href="catalog.html?brand=Lattafa">Lattafa</a>
-          <a href="catalog.html?brand=RASASI">Rasasi</a>
-          <a href="catalog.html?brand=Afnan">Afnan</a>
-          <a href="catalog.html?brand=Al Haramain">Al Haramain</a>
-          <a href="catalog.html?brand=Tom Ford">Tom Ford</a>
-        </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.contactheader">Contact</h4>
-          <a href="mailto:sales@adirselection.com">sales@adirselection.com</a>
-          <a href="tel:+97239297040">+972 (0) 3-9297040</a>
-          <a data-i18n="footer.location">Tel Aviv, Israel</a>
+        <div class="footer-links">
+          <h2 data-i18n="nav.contact">Contact us</h2>
+          <a dir="ltr" href="mailto:sales@adirselection.com">sales@adirselection.com</a>
+          <p data-i18n="footer.location">Tel Aviv, Israel</p>
         </div>
       </div>
-      <div class="footer-bottom" data-i18n="footer.copyright">
-        &copy; 2025 ADIR Selection. All Rights Reserved.
+      <div class="baseline">
+        <p>© <span class="year">2026</span> ADIR Selection Ltd. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <a href="#top"><span data-i18n="nav.top">Back to top</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
       </div>
     </div>
   </footer>
-
-  <script src="translations.js"></script>
-  <script src="catalog-data.js"></script>
-  <script>
-    // Build carousel from random products
-    var track = document.getElementById('carouselTrack');
-    var shuffled = products.slice().sort(function() { return 0.5 - Math.random(); });
-    var carouselItems = shuffled.slice(0, 20);
-    // Duplicate for seamless loop
-    var allItems = carouselItems.concat(carouselItems);
-    var html = '';
-    allItems.forEach(function(p) {
-      html += '<a href="product.html?id=' + p.id + '" class="carousel-card">' +
-        '<img src="' + p.image + '" alt="' + p.title.replace(/"/g, '&quot;') + '" loading="lazy">' +
-        '<div class="carousel-card-body">' +
-          '<div class="carousel-card-brand">' + p.brand + '</div>' +
-          '<div class="carousel-card-title">' + p.title + '</div>' +
-        '</div>' +
-      '</a>';
-    });
-    track.innerHTML = html;
-
-    // Shared UI
-    document.getElementById('menuToggle').addEventListener('click', function() {
-      document.getElementById('navLinks').classList.toggle('open');
-    });
-    document.querySelectorAll('.nav-links a').forEach(function(link) {
-      link.addEventListener('click', function() { document.getElementById('navLinks').classList.remove('open'); });
-    });
-    window.addEventListener('scroll', function() {
-      document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
-    });
-    var observer = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-    }, { threshold: 0.15 });
-    document.querySelectorAll('.fade-in').forEach(function(el) { observer.observe(el); });
-  </script>
-
 </body>
 </html>

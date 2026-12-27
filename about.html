@@ -2,185 +2,117 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us | ADIR Selection</title>
-  <meta name="description" content="ADIR Selection is a leading perfume distribution company, dedicated to providing the finest selection of perfumes to a discerning clientele.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About us | ADIR Selection</title>
+  <meta name="description" content="Based in Tel Aviv, ADIR Selection supplies fine fragrances to retailers and wholesalers. Learn about our selection and distribution services.">
+  <meta name="theme-color" content="#101d15">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/fonts/cormorantgaramond.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script defer src="translations.js?v=2"></script>
+  <script defer src="site.js"></script>
 </head>
-<body>
-
-  <!-- HEADER -->
-  <header id="header" class="scrolled header-with-logo">
-    <div class="header-logo-bar">
-      <a href="index.html"><img src="Website Material/Logo/Logo white.png" alt="ADIR Selection" class="header-center-logo"></a>
-    </div>
-    <nav class="container">
-      <div class="nav-brand"></div>
-      <div class="nav-links" id="navLinks">
+<body class="about" id="top">
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" dir="ltr" aria-label="ADIR Selection"><span>ADIR</span><small>SELECTION</small></a>
+      <nav id="navigation">
         <a href="index.html" data-i18n="nav.home">Home</a>
-        <a href="about.html" class="active" data-i18n="nav.about">About</a>
+        <a href="about.html" aria-current="page" data-i18n="nav.about">About</a>
         <a href="brands.html" data-i18n="nav.brands">Brands</a>
         <a href="catalog.html" data-i18n="nav.catalog">Catalog</a>
-        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact us</a>
+      </nav>
+      <div class="tools">
+        <a href="catalog.html#search" class="search-link" data-label="nav.search" aria-label="Search catalog"><svg class="icon search" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 17l5 5M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0"/></svg></a>
+        <details class="languages">
+          <summary data-label="nav.lang" aria-label="Choose language"><svg class="icon globe" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M16.5 12c0 5.5-2 10-4.5 10S7.5 17.5 7.5 12s2-10 4.5-10 4.5 4.5 4.5 10"/></svg><span id="lang">EN</span><svg class="icon chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+          <div class="choices">
+            <button type="button" lang="en" data-lang="en">English</button>
+            <button type="button" lang="he" data-lang="he">עברית</button>
+          </div>
+        </details>
+        <a class="contact-link" href="contact.html"><span data-i18n="nav.contact">Contact us</span><svg class="icon diagonal" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        <button type="button" class="menu" aria-label="Menu" data-label="nav.menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
       </div>
-      <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()" aria-label="Switch language">עב</button>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
+    </div>
   </header>
 
-  <!-- PAGE HERO -->
-  <section class="page-hero" style="padding-top: 220px;">
-    <div class="page-hero-inner container">
-      <h1 data-i18n="about.hero.title">About Us</h1>
-    </div>
-    <p data-i18n="about.hero.subtitle">Your trusted partner in fine fragrance distribution</p>
-  </section>
-
-  <!-- ABOUT CONTENT -->
-  <section class="section" style="background: var(--cream);">
-    <div class="container">
-      <div class="about-grid fade-in">
-        <div class="about-image">
-          <img src="Website Material/Pictures/about us.png" alt="Premium fragrance experience">
-        </div>
-        <div class="about-text">
-          <h3 data-i18n="about.section.title">ADIR Selection</h3>
-          <div class="gold-line"></div>
-          <p data-i18n="about.section.p1">ADIR Selection is a leading perfume distribution company, dedicated to providing the finest selection of perfumes to a discerning clientele. Our team is committed to offering exceptional service and expertise in curating a collection of premium fragrances.</p>
-          <p data-i18n="about.section.p2">We take pride in our unique approach to perfume distribution, ensuring that each customer receives personalized attention and access to exclusive brands. Our passion for luxury scents sets us apart, and we invite you to experience the sophistication and allure of our carefully chosen perfume collection and brands.</p>
-        </div>
+  <main id="main">
+    <section class="wrap section split">
+      <div>
+        <p class="eyebrow" data-i18n="about.label">About ADIR Selection</p>
+        <h1 data-i18n="about.head">A personal approach to wholesale</h1>
+        <p data-i18n="about.intro">Based in Tel Aviv, ADIR Selection distributes designer, niche and Arabian perfumes to retailers and wholesalers.</p>
+        <p data-i18n="about.text">Whether you’re restocking a bestseller or introducing a new perfume house, our team helps you choose fragrances, confirm quantities and arrange delivery.</p>
+        <a class="button" href="brands.html"><span data-i18n="houses.cta">Explore brands</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
       </div>
-    </div>
-  </section>
-
-  <!-- WAREHOUSE -->
-  <section class="section" style="background: var(--navy); color: var(--white);">
-    <div class="container">
-      <h2 class="section-title fade-in" style="color: var(--white);" data-i18n="about.warehouse.title">Our Warehouse &amp; Distribution</h2>
-      <div class="gold-line"></div>
-      <p class="section-subtitle fade-in" data-i18n="about.warehouse.subtitle">Reliable fulfillment from our state-of-the-art facility</p>
-      <div class="warehouse-grid fade-in">
-        <div class="warehouse-img">
-          <img src="Website Material/Pictures/warehouse.jpg" alt="ADIR Selection warehouse operations">
+      <img src="assets/rose.webp" alt="">
+    </section>
+    <section class="operations">
+      <div class="wrap section">
+        <p class="eyebrow" data-i18n="about.warehouse">Our warehouse</p>
+        <h2 data-i18n="about.logistics">Orders and distribution</h2>
+        <div class="benefits">
+          <div>
+            <span aria-hidden="true">01</span>
+            <h3 data-i18n="about.source">Authentic products</h3>
+            <p data-i18n="about.sourceText">We source our fragrances directly from authorized manufacturers.</p>
+          </div>
+          <div>
+            <span aria-hidden="true">02</span>
+            <h3 data-i18n="about.bulk">Volume orders</h3>
+            <p data-i18n="about.bulkText">We quote wholesale prices based on your selection and order size.</p>
+          </div>
+          <div>
+            <span aria-hidden="true">03</span>
+            <h3 data-i18n="about.delivery">Order fulfillment</h3>
+            <p data-i18n="about.deliveryText">Our warehouse team prepares your order and coordinates delivery.</p>
+          </div>
         </div>
-        <div class="warehouse-img">
-          <img src="Website Material/Pictures/Warehousre.png" alt="ADIR Selection warehouse facility">
-        </div>
+        <img src="Website Material/Pictures/warehouse.jpg" loading="lazy" alt="">
       </div>
-      <div class="features fade-in">
-        <div class="feature">
-          <div class="feature-icon">&#x1f4e6;</div>
-          <h4 data-i18n="about.feature.bulk.title">Bulk Orders</h4>
-          <p data-i18n="about.feature.bulk.text">Competitive wholesale pricing on large volume orders across all brands</p>
-        </div>
-        <div class="feature">
-          <div class="feature-icon">&#x2705;</div>
-          <h4 data-i18n="about.feature.auth.title">100% Authentic</h4>
-          <p data-i18n="about.feature.auth.text">Every product sourced directly from authorized manufacturers</p>
-        </div>
-        <div class="feature">
-          <div class="feature-icon">&#x1f69a;</div>
-          <h4 data-i18n="about.feature.ship.title">Fast Shipping</h4>
-          <p data-i18n="about.feature.ship.text">Efficient order processing and reliable delivery</p>
-        </div>
-        <div class="feature">
-          <div class="feature-icon">&#x1f91d;</div>
-          <h4 data-i18n="about.feature.service.title">Personalized Service</h4>
-          <p data-i18n="about.feature.service.text">Each customer receives personalized attention and access to exclusive brands</p>
-        </div>
+    </section>
+    <section class="cta">
+      <div class="wrap">
+        <div><h2 data-i18n="cta.title">Work with us</h2><p data-i18n="cta.text">Contact our team for wholesale pricing and availability.</p></div>
+        <a class="button outline" href="contact.html"><span data-i18n="partners.cta">Get in touch</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- CONTACT INFO -->
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title fade-in" data-i18n="about.contact.title">Get In Touch</h2>
-      <div class="gold-line"></div>
-      <div class="about-stats fade-in" style="max-width: 900px; margin: 0 auto; grid-template-columns: repeat(3, 1fr);">
-        <div class="stat">
-          <div class="stat-label" style="margin-bottom: 6px;" data-i18n="about.contact.phone">Phone</div>
-          <div style="font-size: 1rem; color: var(--navy);">+972 (0) 3-9297040</div>
-        </div>
-        <div class="stat">
-          <div class="stat-label" style="margin-bottom: 6px;" data-i18n="about.contact.email">Email</div>
-          <div style="font-size: 1rem; color: var(--navy);"><a href="mailto:sales@adirselection.com" style="color: var(--gold);">sales@adirselection.com</a></div>
-        </div>
-        <div class="stat">
-          <div class="stat-label" style="margin-bottom: 6px;" data-i18n="about.contact.address">Address</div>
-          <div style="font-size: 0.9rem; color: var(--navy); line-height: 1.5;">ADIR SELECTION LTD.<br>Neeman Yuval Prof. 5<br>Tel Aviv-Yafo 6967172, Israel</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta-banner">
-    <div class="container">
-      <h2 data-i18n="cta.partner.title">Ready to Partner With Us?</h2>
-      <p data-i18n="cta.partner.text">Contact us to become a customer and access our exclusive selection.</p>
-      <a href="contact.html" class="cta-btn" data-i18n="cta.partner.btn">Contact Us Today</a>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
   <footer>
-    <div class="container">
+    <div class="wrap">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <img src="Website Material/Logo/Logo white.png" alt="ADIR Selection" class="footer-logo">
-          <p data-i18n="footer.tagline">Your trusted partner in fine fragrance distribution. We bring premium, niche, and designer perfumes to a selected customer base.</p>
+        <div><a class="wordmark" href="index.html" dir="ltr" aria-label="ADIR Selection"><span>ADIR</span><small>SELECTION</small></a><p data-i18n="footer.title">Fine fragrance distribution</p></div>
+        <div class="footer-links">
+          <h2 data-i18n="footer.links">Explore</h2>
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="brands.html" data-i18n="nav.brands">Brands</a>
+          <a href="catalog.html" data-i18n="nav.catalog">Catalog</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact us</a>
         </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.pages">Pages</h4>
-          <a href="index.html" data-i18n="footer.home">Home</a>
-          <a href="about.html" data-i18n="footer.about">About Us</a>
-          <a href="brands.html" data-i18n="footer.brands">Our Brands</a>
-          <a href="catalog.html" data-i18n="footer.catalog">Catalog</a>
-          <a href="contact.html" data-i18n="footer.contact">Contact</a>
+        <div class="footer-links">
+          <h2 data-i18n="footer.brands">Fragrance houses</h2>
+          <a dir="ltr" href="catalog.html?brand=Lattafa">Lattafa</a>
+          <a dir="ltr" href="catalog.html?brand=Tom%20Ford">Tom Ford</a>
+          <a dir="ltr" href="catalog.html?brand=Gucci">Gucci</a>
+          <a dir="ltr" href="catalog.html?brand=Afnan">Afnan</a>
+          <a dir="ltr" href="catalog.html?brand=Givenchy">Givenchy</a>
         </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.topbrands">Top Brands</h4>
-          <a href="catalog.html?brand=Lattafa">Lattafa</a>
-          <a href="catalog.html?brand=RASASI">Rasasi</a>
-          <a href="catalog.html?brand=Afnan">Afnan</a>
-          <a href="catalog.html?brand=Al Haramain">Al Haramain</a>
-          <a href="catalog.html?brand=Tom Ford">Tom Ford</a>
-        </div>
-        <div class="footer-col">
-          <h4 data-i18n="footer.contactheader">Contact</h4>
-          <a href="mailto:sales@adirselection.com">sales@adirselection.com</a>
-          <a href="tel:+97239297040">+972 (0) 3-9297040</a>
-          <a data-i18n="footer.location">Tel Aviv, Israel</a>
+        <div class="footer-links">
+          <h2 data-i18n="nav.contact">Contact us</h2>
+          <a dir="ltr" href="mailto:sales@adirselection.com">sales@adirselection.com</a>
+          <p data-i18n="footer.location">Tel Aviv, Israel</p>
         </div>
       </div>
-      <div class="footer-bottom" data-i18n="footer.copyright">
-        &copy; 2025 ADIR Selection. All Rights Reserved.
+      <div class="baseline">
+        <p>© <span class="year">2026</span> ADIR Selection Ltd. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <a href="#top"><span data-i18n="nav.top">Back to top</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
       </div>
     </div>
   </footer>
-
-  <script src="translations.js"></script>
-  <script>
-    document.getElementById('menuToggle').addEventListener('click', function() {
-      document.getElementById('navLinks').classList.toggle('open');
-    });
-    document.querySelectorAll('.nav-links a').forEach(function(link) {
-      link.addEventListener('click', function() { document.getElementById('navLinks').classList.remove('open'); });
-    });
-    window.addEventListener('scroll', function() {
-      document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
-    });
-    var observer = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-    }, { threshold: 0.15 });
-    document.querySelectorAll('.fade-in').forEach(function(el) { observer.observe(el); });
-  </script>
-
 </body>
 </html>
